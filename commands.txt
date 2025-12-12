@@ -1,0 +1,1 @@
+python3 removeNum.py lecture2.txt lecture2_cleaned.txt --flatten
